@@ -1,4 +1,4 @@
-# Tyrian2000
+# Tyrian2000 (DOS Version 한글화)
 타이리안 2000 DOS 한국어 패치 프로젝트
 Version 1.93 | Classic & Deluxe Edition
 
