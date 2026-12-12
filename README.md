@@ -262,7 +262,7 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **통합 패처 — 권장**
 
-[**Tyrian_KR_v192_MultiDOS_Patcher.zip**]
+[**Tyrian_KR_GOG_v193_RC2_Combined_Patcher.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_Combined_Patcher.zip)
 
 
 • PC 및 안드로이드 지원
@@ -276,12 +276,12 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **Classic PC 패치**
 
-[**Tyrian_KR_v192_Classic_MultiDOS_PC.zip**]
+[**Tyrian_KR_GOG_v193_RC2_PC_Patcher.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_PC_Patcher.zip)
 
 
 **Deluxe PC 패치**
 
-[**Tyrian_KR_v192_Deluxe_MultiDOS_PC.zip**]
+[**Tyrian_KR_GOG_v193_RC2_Android_Patcher.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_Android_Patcher.zip)
 
 
 **처음 설치하시는 분들은 통합 패처를 이용하시는 것을 권장합니다.**
