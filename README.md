@@ -305,7 +305,7 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **설치할 때 주의사항**
 
-이미 v1.82 GOG 한글판을 설치했다면 다음 순서로 진행하세요.
+기존 패치 한글판을 설치했다면 다음 순서로 진행하세요.
 
 * 새 패처의 `RESTORE_GOG.cmd` 실행
 
