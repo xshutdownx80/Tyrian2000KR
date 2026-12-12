@@ -262,8 +262,7 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **통합 패처 — 권장**
 
-[**Tyrian_KR_v192_MultiDOS_Patcher.zip**](https://github.com/xshutdownx80/Tyrian2000/releases/download/tyrian2000/Tyrian_KR_v193_MultiDOS_Patcher.zip)
-
+[**Tyrian_KR_v192_MultiDOS_Patcher.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_Combined_Patcher.zip)
 
 • PC 및 안드로이드 지원
 
@@ -274,14 +273,14 @@ Test Emulrator : Retroark (Dosbox-Pure)
 • 웹 브라우저 기반 오프라인 패치
 
 
-**Classic PC 패치**
+**PC 전용 패치**
 
-[**Tyrian_KR_v192_Classic_MultiDOS_PC.zip**](https://github.com/xshutdownx80/Tyrian2000/releases/download/tyrian2000/Tyrian_KR_v193_Classic_MultiDOS_PC.zip)
+[**Tyrian_KR_v192_Classic_MultiDOS_PC.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_PC_Patcher.zip)
 
 
-**Deluxe PC 패치**
+**안드로이드 전용 패치**
 
-[**Tyrian_KR_v192_Deluxe_MultiDOS_PC.zip**](https://github.com/xshutdownx80/Tyrian2000/releases/download/tyrian2000/Tyrian_KR_v193_Deluxe_MultiDOS_PC.zip)
+[**Tyrian_KR_v192_Deluxe_MultiDOS_PC.zip**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/tyrian2000/Tyrian_KR_GOG_v193_RC2_Android_Patcher.zip)
 
 
 **처음 설치하시는 분들은 통합 패처를 이용하시는 것을 권장합니다.**
@@ -302,6 +301,39 @@ Test Emulrator : Retroark (Dosbox-Pure)
 8. 생성된 한글판 ZIP 파일을 저장합니다.
 9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.
 패처는 별도의 인터넷 연결 없이 사용할 수 있습니다.
+
+**설치할 때 주의사항**
+
+기존 버전 한글판을 설치했다면 다음 순서로 진행하세요.
+
+* 새 패처의 `RESTORE_GOG.cmd` 실행
+
+* 기존 GOG 게임 폴더 지정
+
+* 영문 원본 복구 확인
+
+* `INSTALL_GOG.cmd` 실행
+
+* Deluxe 또는 Classic 선택
+
+* 설치 완료 후 기존 GOG 런처로 실행
+
+안드로이드에서는 기존 GOG ZIP 대신 원본 ZIP을 선택해서 새 한글판 ZIP을 생성하면 됩니다.
+
+**꼭 알아둘 점**
+
+이번 패치는 v1.93 RC2입니다.
+
+* Deluxe: v1.92 실기 검수 기반이며, v1.93의 새 비밀 스테이지 알림은 아직 실기 검수가 필요합니다.
+
+* Classic: 실제 게임 플레이 검수가 아직 완료되지 않았습니다.
+
+* GOG Windows 런처 및 실제 안드로이드 DOSBox 구동도 추가 테스트가 필요합니다.
+
+GOG Galaxy의 Verify/Repair는 수정된 게임 파일을 원본으로 되돌릴 수 있으므로 패치 사용 중에는 실행하지 않는 것이 좋습니다.
+
+이제 PC용 DOS 원본, 안드로이드용 DOS 원본, GOG판까지 모두 v1.93 계열로 통합할 수 있게 됐습니다.
+
 
 **PC 전용 패치**
 
@@ -388,6 +420,10 @@ v1.92에서는 마지막으로 전투 시작 안내와 슈퍼 아케이드 해�
 ───
 
 📝 **주요 변경 이력**
+
+**v1.93 RC2**
+
+• GOG 버전 추가
 
 **v1.93**
 
