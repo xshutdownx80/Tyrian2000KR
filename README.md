@@ -292,6 +292,7 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **통합 패처 사용**
 
+**Android**
 1. Tyrian 2000 영문 DOS 원본 게임을 준비합니다.
 2. 통합 패처 ZIP 파일을 다운로드합니다.
 3. 압축을 해제합니다.
@@ -302,6 +303,13 @@ Test Emulrator : Retroark (Dosbox-Pure)
 8. 생성된 한글판 ZIP 파일을 저장합니다.
 9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.
 패처는 별도의 인터넷 연결 없이 사용할 수 있습니다.
+
+**PC**
+1. INSTALL_GOG.cmd를 실행합니다. (파이썬 3.8버전 이상 필요)
+2. 클래식 또는 디럭스 중 하나를 선택합니다.
+3. 설치경로를 입력합니다. (ex. "C:\Program Files\GOG Galaxy\Games\Tyrian 2000")
+4. 설치오류가 뜬다면 기존 패치가 설치되어있는 경우이므로 RESTORE_GOG.cmd 실행하고 다시 시도합니다.
+   
 
 **설치할 때 주의사항**
 
