@@ -292,48 +292,24 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 **통합 패처 사용**
 
-**Android**
-1. Tyrian 2000 영문 DOS 원본 게임을 준비합니다.
-2. 통합 패처 ZIP 파일을 다운로드합니다.
-3. 압축을 해제합니다.
-4. Tyrian_DOS_Patcher.html 파일을 웹 브라우저에서 실행합니다.
-5. Classic 또는 Deluxe Edition을 선택합니다.
-6. 영문 원본 게임 ZIP 파일을 선택합니다.
-7. 한글판 ZIP 생성 버튼을 누릅니다.
-8. 생성된 한글판 ZIP 파일을 저장합니다.
+**Android & PC 통합설치**
+1. Tyrian 2000 영문 DOS 원본 게임 및 GOG게임 설치폴더 경로 확인 합니다.
+2. 통합 패처 HTML 파일을 다운로드합니다.
+3. html 파일을 웹 브라우저에서 실행합니다.
+4. Classic 또는 Deluxe Edition을 선택합니다.
+5. PC로 플레이 하실분들은 경로 설정 하시면 됩니다. (EX."C:\Program Files\GOG Galaxy\Games\Tyrian 2000")
+6. Android 또는 기타 빌드의 게임을 pc로 즐기실 분들은 ZIP패치로 해당 ZIP파일을 선택하세요.
+7. 한글패치 생성 또는 한글판 ZIP 버튼을 누릅니다.
+8. 생성된 한글판 ZIP 파일을 저장합니다. (PC 버전은 폴더에 자동설치 됩니다.)
 9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.
 패처는 별도의 인터넷 연결 없이 사용할 수 있습니다. 
-9. Emulator는 Retroark (Dosbox-Pure) 추천드립니다.
+9. Android Emulator는 Retroark (Dosbox-Pure) 추천드립니다.
 
-
-**PC**
-1. INSTALL_GOG.cmd를 실행합니다. (파이썬 3.8버전 이상 필요)
-2. 클래식 또는 디럭스 중 하나를 선택합니다.
-3. 설치경로를 입력합니다. (ex. "C:\Program Files\GOG Galaxy\Games\Tyrian 2000")
-4. 설치오류가 뜬다면 기존 패치가 설치되어있는 경우이므로 RESTORE_GOG.cmd 실행하고 다시 시도합니다.
    
-
-**설치할 때 주의사항**
-
-기존 패치 한글판을 설치했다면 다음 순서로 진행하세요.
-
-* 새 패처의 `RESTORE_GOG.cmd` 실행
-
-* 기존 GOG 게임 폴더 지정
-
-* 영문 원본 복구 확인
-
-* `INSTALL_GOG.cmd` 실행
-
-* Deluxe 또는 Classic 선택
-
-* 설치 완료 후 기존 GOG 런처로 실행
-
-안드로이드에서는 기존 GOG ZIP 대신 원본 ZIP을 선택해서 새 한글판 ZIP을 생성하면 됩니다.
 
 **꼭 알아둘 점**
 
-이번 패치는 v1.93 RC2입니다.
+이번 패치는 v1.93 RC3입니다.
 
 * Deluxe: v1.92 실기 검수 기반이며, v1.93의 새 비밀 스테이지 알림은 아직 실기 검수가 필요합니다.
 
@@ -346,10 +322,6 @@ GOG Galaxy의 Verify/Repair는 수정된 게임 파일을 원본으로 되돌릴
 이제 PC용 DOS 원본, 안드로이드용 DOS 원본, GOG판까지 모두 v1.93 계열로 통합할 수 있게 됐습니다.
 
 
-**PC 전용 패치**
-
-PC 전용 패치는 압축파일에 포함된 사용설명서에 따라 적용하시면 됩니다.
-패치 적용 전 기존 게임 파일과 세이브 데이터를 백업하는 것을 권장합니다.
 
 **☆ 실행 시 주의사항 ☆**
 
@@ -431,6 +403,10 @@ v1.92에서는 마지막으로 전투 시작 안내와 슈퍼 아케이드 해�
 
 📝 **주요 변경 이력**
 
+
+**v1.93 RC3**
+
+• 크리스마스 패치 및 HTML 설치방법 통합
 
 **v1.93 RC2**
 
