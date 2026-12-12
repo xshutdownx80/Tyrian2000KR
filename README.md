@@ -302,7 +302,7 @@ Test Emulrator : Retroark (Dosbox-Pure)
 7. 한글판 ZIP 생성 버튼을 누릅니다.
 8. 생성된 한글판 ZIP 파일을 저장합니다.
 9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.
-패처는 별도의 인터넷 연결 없이 사용할 수 있습니다.
+패처는 별도의 인터넷 연결 없이 사용할 수 있습니다.  
 10.Emulator는 Retroark (Dosbox-Pure)로 실행하시는걸 추천드립니다.
 
 
