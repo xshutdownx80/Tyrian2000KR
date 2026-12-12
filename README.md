@@ -106,7 +106,9 @@ Version 1.93 | Classic & Deluxe Edition
 
 🛠️ **기술적 작업 내용**
 
+
 1. **실행파일 분석 및 수정**
+
    
 • DOS 실행파일 내부 구조 분석
 
@@ -120,9 +122,11 @@ Version 1.93 | Classic & Deluxe Edition
 
 • 번역 데이터 검색 루틴 오류 수정
 
-• 실행파일 세그먼트 및 재배치 구조 검증
+• 실행파일 세그먼트 및 재배치 구조 검증  
+
 
 2. **한글 글꼴 시스템 구축**
+
 
 • 원본 비트맵 글꼴 구조 분석
 
@@ -141,6 +145,7 @@ Version 1.93 | Classic & Deluxe Edition
 
 3. **암호화된 텍스트 데이터 분석**
 
+
 • TYRIAN.HDT 데이터 분석
 
 • CUBETXT 데이터 분석
@@ -158,6 +163,7 @@ Version 1.93 | Classic & Deluxe Edition
 
 4. **그래픽 및 인터페이스 개선**
 
+
 • 전방 및 후방 무기 표시 한글화
 
 • 전투 HUD 가독성 개선
@@ -172,6 +178,7 @@ Version 1.93 | Classic & Deluxe Edition
 
 
 5. **안정성 및 호환성 개선**
+
 
 • 출격 시 발생하는 크래시 수정
 
@@ -191,6 +198,8 @@ Version 1.93 | Classic & Deluxe Edition
 ───
 
 🧩 **에디션 안내**
+
+
 본 한글 패치는 두 가지 에디션으로 제공됩니다.
 
 **Classic Edition**
