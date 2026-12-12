@@ -272,6 +272,8 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 • 웹 브라우저 기반 오프라인 패치
 
+**크리스마스 패치는 릴리즈에서 받으시면 됩니다.**
+
 
 ───
 
