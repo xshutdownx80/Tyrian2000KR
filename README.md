@@ -182,15 +182,18 @@ Test Emulrator : Retroark (Dosbox-Pure)
 통합 패처 — 권장
 
 Tyrian_KR_v192_MultiDOS_Patcher.zip
+
 • PC 및 안드로이드 지원
 • Classic / Deluxe 선택 가능
 • 지원하는 DOS 원본 자동 식별
 • 웹 브라우저 기반 오프라인 패치
 
 Classic PC 패치
+
 Tyrian_KR_v192_Classic_MultiDOS_PC.zip
 
 Deluxe PC 패치
+
 Tyrian_KR_v192_Deluxe_MultiDOS_PC.zip
 
 처음 설치하시는 분들은 통합 패처를 이용하시는 것을 권장합니다.
