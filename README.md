@@ -8,6 +8,13 @@ Version 1.93 | Classic & Deluxe Edition
 
 ───
 
+|<img width="400" height="330" alt="Screenshot_20261212_103413_RetroArch Plus" src="https://github.com/user-attachments/assets/09103ba5-6090-4759-9b5f-af6c8d5a6ddc" />|<img width="400" height="330" alt="Screenshot_20261212_103431_RetroArch Plus" src="https://github.com/user-attachments/assets/d6cbffaf-628b-4634-853a-19d9f740f651" />|
+|:---:|:---:|
+|<img width="400" height="330" alt="Screenshot_20261212_103446_RetroArch Plus" src="https://github.com/user-attachments/assets/d892aabc-4928-47d9-9f0f-3c89d8df02b4" />|<img width="400" height="330" alt="Screenshot_20261212_103500_RetroArch Plus" src="https://github.com/user-attachments/assets/17c94ded-48e6-4154-932b-a1c655de0d4c" />|
+|<img width="400" height="330" alt="Screenshot_20261212_103519_RetroArch Plus" src="https://github.com/user-attachments/assets/9e49fe11-8daf-47d0-a7cb-051bb62a1af5" />|<img width="400" height="330" alt="Screenshot_20261212_103534_RetroArch Plus" src="https://github.com/user-attachments/assets/3acdfda0-be40-4083-85d9-4a822ba2c664" />|
+|<img width="400" height="330" alt="Screenshot_20261212_103556_RetroArch Plus" src="https://github.com/user-attachments/assets/c1241a72-b2d5-4f8c-aff5-00faa4bbb483" />|<img width="400" height="330" alt="Screenshot_20261212_103619_RetroArch Plus" src="https://github.com/user-attachments/assets/bdbe455b-4515-445a-af5c-2132ea3e74bb" />|
+<img width="400" height="330" alt="Screenshot_20261212_103656_RetroArch Plus" src="https://github.com/user-attachments/assets/86fb9eaa-a8c9-411a-b7f0-49cd861e9b34" />|
+
 ✨ 주요 특징
 
 • DOS판 Tyrian 2000 기반 한국어 패치
