@@ -258,9 +258,11 @@ GitHub의 Releases 메뉴에서 최신 패치 파일을 다운로드하실 수 �
 
 Test Emulrator : Retroark (Dosbox-Pure)
 
-**통합 패처 — 권장**
+~~**통합 패처 — 권장**~~
 
-[**Tyrian_KR_v193_RC3_Universal_Patcher_v2.html**](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_Universal_Patcher_v2.html)
+[GOG PC 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_GOG_PC_Patcher.exe)
+
+[Android & 일반 도스 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_Android_Patcher.html)
 
 • PC 및 안드로이드 지원
 
@@ -294,10 +296,6 @@ Test Emulrator : Retroark (Dosbox-Pure)
 통합패치가 버그가 많은 관계로 GOG PC 버전과 안드로이드,일반도스 버전 나누어서 배포합니다.
 
 번거롭게 해드려 죄송합니다.
-
-[GOG PC 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_GOG_PC_Patcher.exe)
-
-[Android & 일반 도스 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_Android_Patcher.html)   
 
 **꼭 알아둘 점**
 
