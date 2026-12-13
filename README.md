@@ -276,20 +276,25 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 💻 **설치 방법**
 
-**통합 패처 사용**
+~~**통합 패처 사용**~~
 
-**Android & PC 통합설치**
-1. Tyrian 2000 영문 DOS 원본 게임 및 GOG게임 설치폴더 경로 확인 합니다.
-2. 통합 패처 HTML 파일을 다운로드합니다.
-3. html 파일을 웹 브라우저에서 실행합니다.
-4. Classic 또는 Deluxe Edition을 선택합니다.
-5. PC로 플레이 하실분들은 경로 설정 하시면 됩니다. (EX."C:\Program Files\GOG Galaxy\Games\Tyrian 2000")
-6. Android 또는 기타 빌드의 게임을 pc로 즐기실 분들은 ZIP패치로 해당 ZIP파일을 선택하세요.
-7. 한글패치 생성 또는 한글판 ZIP 버튼을 누릅니다.
-8. 생성된 한글판 ZIP 파일을 저장합니다. (PC 버전은 폴더에 자동설치 됩니다.)
-9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.
-패처는 별도의 인터넷 연결 없이 사용할 수 있습니다. 
-9. Android Emulator는 Retroark (Dosbox-Pure) 추천드립니다.
+~~**Android & PC 통합설치**~~
+~~1. Tyrian 2000 영문 DOS 원본 게임 및 GOG게임 설치폴더 경로 확인 합니다.~~
+~~2. 통합 패처 HTML 파일을 다운로드합니다.~~
+~~3. html 파일을 웹 브라우저에서 실행합니다.~~
+~~4. Classic 또는 Deluxe Edition을 선택합니다.~~
+~~5. PC로 플레이 하실분들은 경로 설정 하시면 됩니다. (EX."C:\Program Files\GOG Galaxy\Games\Tyrian 2000")~~
+~~6. Android 또는 기타 빌드의 게임을 pc로 즐기실 분들은 ZIP패치로 해당 ZIP파일을 선택하세요.~~
+~~7. 한글패치 생성 또는 한글판 ZIP 버튼을 누릅니다.~~
+~~8. 생성된 한글판 ZIP 파일을 저장합니다. (PC 버전은 폴더에 자동설치 됩니다.)~~
+~~9. 사용 중인 DOS 실행 환경에서 게임을 실행합니다.~~
+~~패처는 별도의 인터넷 연결 없이 사용할 수 있습니다.~~
+~~9. Android Emulator는 Retroark (Dosbox-Pure) 추천드립니다.~~
+
+통합패치가 버그가 많은 관계로 GOG PC 버전과 안드로이드,일반도스 버전 나누어서 배포합니다.
+
+번거롭게 해드려 죄송합니다.
+
 
    
 
