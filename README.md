@@ -295,8 +295,9 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 번거롭게 해드려 죄송합니다.
 
+[GOG PC 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_GOG_PC_Patcher.exe)
 
-   
+[Android & 일반 도스 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_Android_Patcher.html)   
 
 **꼭 알아둘 점**
 
