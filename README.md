@@ -1,6 +1,6 @@
 # Tyrian2000 (DOS Version 한글화)
 타이리안 2000 DOS 한국어 패치 프로젝트
-Version 1.93 | Classic & Deluxe Edition
+Version 1.95 | Classic & Deluxe Edition
 
 1999년에 출시된 고전 DOS 슈팅게임 **Tyrian 2000(타이리안 2000)**의 한국어 패치 프로젝트입니다.
 단순한 메뉴 번역을 넘어 게임의 방대한 세계관과 스토리, 데이터큐브, 인터페이스, 환경설정, 엔딩 등 싱글플레이 전반을 한국어로 즐길 수 있도록 제작하였습니다.
