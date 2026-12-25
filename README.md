@@ -260,9 +260,9 @@ Test Emulrator : Retroark (Dosbox-Pure)
 
 ~~**통합 패처 — 권장**~~
 
-[GOG PC 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_GOG_PC_Patcher.exe)
+[GOG PC 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/Tyrian2000_V1.95/Tyrian_KR_v195_PC_Patcher.exe)
 
-[Android & 일반 도스 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/TYRIAN2000_V1.93RC3/Tyrian_KR_v193_RC3_Android_Patcher.html)
+[Android & 일반 도스 버전 다운로드](https://github.com/xshutdownx80/Tyrian2000KR/releases/download/Tyrian2000_V1.95/Tyrian_KR_v195_Android_Patcher.html)
 
 • PC 및 안드로이드 지원
 
@@ -298,8 +298,6 @@ Test Emulrator : Retroark (Dosbox-Pure)
 번거롭게 해드려 죄송합니다.
 
 **꼭 알아둘 점**
-
-이번 패치는 v1.93 RC3입니다.
 
 * Deluxe: v1.92 실기 검수 기반이며, v1.93의 새 비밀 스테이지 알림은 아직 실기 검수가 필요합니다.
 
@@ -392,6 +390,10 @@ v1.92에서는 마지막으로 전투 시작 안내와 슈퍼 아케이드 해�
 
 📝 **주요 변경 이력**
 
+V.1.95
+• 큐브데이터 버그 수정
+• 메인메뉴 오타 수정
+• PC GOG 인스톨러 호환성 업그레이드
 
 **v1.93 RC3**
 
